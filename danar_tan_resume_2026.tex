@@ -27,7 +27,7 @@
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
 \addtolength{\topmargin}{-.65in}
-\addtolength{\textheight}{1.3in}
+\addtolength{\textheight}{1.45in}
 
 \urlstyle{same}
 \raggedbottom
@@ -36,7 +36,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
+  \vspace{-6pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 \pdfgentounicode=1
@@ -90,14 +90,14 @@
         \resumeItem{Selected as \textbf{1 of 100 top IT students} for Monash's 21-week Industry-Based Learning (IBL) placement program.}
       \resumeItemListEnd
 
-    \resumeProjectHeading{\textbf{Applied AI Engineering Intern} $|$ V2 AI $|$ \emph{Anthropic SDK, Python, Claude}}{Nov 2026 -- Jan 2027}
+    \resumeSubheading{\textbf{Applied AI Engineering Intern} $|$ V2 AI}{Nov 2026 -- Jan 2027}{Anthropic SDK, Python, Claude}{}
       \resumeItemListStart
         \resumeItem{Developed an AI sales agent (Anthropic SDK) for a simulated internet provider, freeing its support team from the repetitive availability and pricing questions that make up 80\% of customer chats.}
         \resumeItem{Created a \textbf{27-case evaluation suite} (code checks and an LLM judge) to refine the agent's prompts and tools, achieving \textbf{100\% accuracy} on plans and prices and \textbf{100\% lead capture} from interested customers.}
         \resumeItem{Benchmarked Claude Haiku 4.5 against Sonnet 5 and selected Haiku for matching Sonnet's 100\% pass rate at \textbf{less than half the response time} (1.5 s vs 3.6 s p95), at an estimated \textbf{1.2\textcent{} per conversation}.}
       \resumeItemListEnd
 
-    \resumeProjectHeading{\textbf{Co-founder \& Software Engineer} $|$ \href{https://alpetuna.github.io/TutorAI-FIT3195/}{\underline{Swotmate}} $|$ \emph{AWS Bedrock, Claude, Python, Docker}}{Jul 2026 -- Oct 2026}
+    \resumeSubheading{\textbf{Co-founder \& Software Engineer} $|$ \href{https://alpetuna.github.io/TutorAI-FIT3195/}{\underline{Swotmate}}}{Jul 2026 -- Oct 2026}{AWS Bedrock, Claude, Python, Docker}{}
       \resumeItemListStart
         \resumeItem{Built a voice AI tutor prototype for VCE students through Monash's Deep Tech Entrepreneurship program; \href{https://www.linkedin.com/feed/update/urn:li:activity:7519564353310932992/}{\textbf{won the Final Shark Tank Elevator Pitch and People's Choice Award}}, judged by Antler and Monash Ventures.}
         \resumeItem{Architected a \textbf{three-agent framework}: an orchestrator that plans sessions, a reasoning supervisor that marks answers and drives a shared whiteboard, and a voice model (AWS Nova Sonic 2) limited to conversation.}
@@ -110,15 +110,15 @@
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{\href{https://github.com/taxiivation-hfp/retention-router}{\underline{Retention Router}}} $|$ \emph{Python, TypeScript, Claude API, Supabase/Postgres, ElevenLabs, Twilio}}{}
+      \resumeSubheading
+          {\textbf{\href{https://github.com/taxiivation-hfp/retention-router}{\underline{Retention Router}}}}{}{Python, TypeScript, Claude API, Supabase/Postgres, ElevenLabs, Twilio}{}
           \resumeItemListStart
-            \resumeItem{Led a four-person team to the \textbf{top 8} of the Forward: AI in Business Hackathon, building an outbound voice agent (ElevenLabs, Twilio) that calls gym members to renew memberships and win back inactive ones.}
+            \resumeItem{Led a four-person team to the \textbf{top 8} of the Forward: AI in Business Hackathon, building an outbound voice agent (\textbf{ElevenLabs}, \textbf{Twilio}) that calls gym members to renew memberships and win back inactive ones.}
             \resumeItem{Built a document extraction pipeline with Claude structured outputs that parses PDF price lists into typed settings, checking each value against a verbatim source quote to \textbf{block prompt injection}.}
             \resumeItem{Built a test suite of \textbf{81 deterministic checks and 31 simulated calls}, replaced the voice agents' underlying model to eliminate reasoning leaks, and refined their prompts to raise the call pass rate from \textbf{74\% to 97\%}.}
           \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{\href{https://github.com/taxiivation-hfp/personal-dashboard}{\underline{Personal Analytics Dashboard}}} $|$ \emph{Next.js, TypeScript, Claude API, libSQL/Turso, Vercel}}{}
+      \resumeSubheading
+          {\textbf{\href{https://github.com/taxiivation-hfp/personal-dashboard}{\underline{Personal Analytics Dashboard}}}}{}{Next.js, TypeScript, Claude API, libSQL/Turso, Vercel}{}
           \resumeItemListStart
             \resumeItem{Built a full-stack tracker (Next.js, libSQL) integrating Google Calendar through OAuth 2.0 and its REST API, with date-range caching that cut calendar requests from \textbf{three to one per action}.}
             \resumeItem{Analyzed a month of daily-use data and found that tasks planned in the early morning ($\sim$6am) had the highest adherence; restructured my daily routine around the findings, raising average weekly adherence from \textbf{66\% to 87\%}.}
