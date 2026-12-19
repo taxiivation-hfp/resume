@@ -31,12 +31,12 @@
 
 \urlstyle{same}
 \raggedbottom
-\linespread{0.95}
+\linespread{1.0}
 \raggedright
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}{
-  \vspace{-8pt}\scshape\raggedright\large
+  \vspace{-4pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 \pdfgentounicode=1
@@ -45,7 +45,7 @@
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \small\textbf{#1} & \small #2 \\
+      \small #1 & \small #2 \\
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-7pt}
 }
@@ -60,8 +60,8 @@
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.13in, itemsep=2pt, parsep=0pt, topsep=3pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.13in, itemsep=3pt, parsep=0pt, topsep=4pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 \begin{document}
 
@@ -69,9 +69,7 @@
 \begin{center}
     \textbf{\Huge \scshape Danar Tan} \\ \vspace{1pt}
     \small +61 470 517 310 $|$ \href{mailto:danarrtan@gmail.com}{danarrtan@gmail.com} $|$
-    \href{https://linkedin.com/in/danar-tan}{linkedin.com/in/danar-tan} $|$ \href{https://github.com/taxiivation-hfp}{github.com/taxiivation-hfp} $|$ Clayton, VIC 3168 \\ \vspace{2pt}
-    \footnotesize Working rights: Student visa (subclass 500) valid to 30 Aug 2027, 48 hours per fortnight in teaching periods, unlimited in breaks. \\
-    \footnotesize Eligible for Temporary Graduate visa (subclass 485) after graduation. \\
+    \href{https://linkedin.com/in/danar-tan}{linkedin.com/in/danar-tan} $|$ \href{https://github.com/taxiivation-hfp}{github.com/taxiivation-hfp}
 \end{center}
 
 %-----------EDUCATION-----------
@@ -84,31 +82,25 @@
   \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------
-\section{Experience}
+\section{Professional Experience}
   \resumeSubHeadingListStart
 
-    \resumeSubheading
-      {Origin Energy}{Feb 2027 -- Jun 2027}
-      {Incoming Data Engineer Intern}{Melbourne, VIC}
+    \resumeProjectHeading{\textbf{Incoming Data Engineer Intern} $|$ Origin Energy}{Feb 2027 -- Jun 2027}\vspace{4pt}
 
-    \resumeSubheading
-      {V2 AI $|$ {\mdseries\itshape\small Anthropic SDK, Python, Claude}}{Nov 2026 -- Jan 2027}
-      {AI Engineering Intern}{Melbourne, VIC}
+    \resumeProjectHeading{\textbf{AI Engineering Intern} $|$ V2 AI $|$ \emph{Anthropic SDK, Python, Claude}}{Nov 2026 -- Jan 2027}
       \resumeItemListStart
         \resumeItem{Developed an AI sales agent (Anthropic SDK) for a simulated internet provider, freeing its support team from the repetitive availability and pricing questions that make up 80\% of customer chats.}
-        \resumeItem{Created a 27-case evaluation suite (code checks and an LLM judge) to refine the agent's prompts and tools, achieving 100\% accuracy on plans and prices and 100\% lead capture from interested customers.}
-        \resumeItem{Benchmarked Claude Haiku 4.5 against Sonnet 5 and selected Haiku for matching Sonnet's 100\% pass rate at less than half the response time (1.5 s vs 3.6 s p95), at an estimated 1.2\textcent{} per conversation.}
+        \resumeItem{Created a \textbf{27-case evaluation suite} (code checks and an LLM judge) to refine the agent's prompts and tools, achieving \textbf{100\% accuracy} on plans and prices and \textbf{100\% lead capture} from interested customers.}
+        \resumeItem{Benchmarked Claude Haiku 4.5 against Sonnet 5 and selected Haiku for matching Sonnet's 100\% pass rate at \textbf{less than half the response time} (1.5 s vs 3.6 s p95), at an estimated \textbf{1.2\textcent{} per conversation}.}
       \resumeItemListEnd
 
-    \resumeSubheading
-      {\href{https://alpetuna.github.io/TutorAI-FIT3195/}{\underline{Swotmate}} $|$ {\mdseries\itshape\small AWS Bedrock, Claude, Python, TypeScript, Node.js, Docker}}{Jul 2026 -- Oct 2026}
-      {Co-founder and Engineer, four-person founding team}{Melbourne, VIC}
+    \resumeProjectHeading{\textbf{Co-founder \& Software Engineer} $|$ \href{https://alpetuna.github.io/TutorAI-FIT3195/}{\underline{Swotmate}} $|$ \emph{AWS Bedrock, Claude, Python, Docker}}{Jul 2026 -- Oct 2026}
       \resumeItemListStart
-        \resumeItem{Voice AI Tutor for VCE Students, founded through Monash's Deep Tech Entrepreneurship; \href{https://www.linkedin.com/feed/update/urn:li:activity:7519564353310932992/}{won the Final Shark Tank Elevator Pitch and People's Choice Award}, judged by Antler and Monash Ventures.}
-        \resumeItem{Architected a three-agent framework: an orchestrator that plans sessions, a reasoning supervisor that marks answers and drives a shared whiteboard, and a voice model (AWS Nova Sonic 2) limited to conversation.}
-        \resumeItem{Created an offline evaluation harness scoring retrieval quality against a fixed regression set (local vector index with the same interface as Bedrock knowledge base), cutting each test cycle from $\sim$10 min on AWS to under 1 min.}
-        \resumeItem{Implemented asynchronous tool calling that cut average response latency by 52\% (2,500 ms to 1,200 ms), letting the voice model start speaking while content is still streaming from the supervisor.}
-        \resumeItem{Built the RAG layer over AWS Bedrock, grounding every tutor response in official VCE content, achieving a top 5 retrieval hit rate of 91\% by tuning chunk boundaries and the sliding context window.}
+        \resumeItem{Built a voice AI tutor prototype for VCE students through Monash's Deep Tech Entrepreneurship program; \href{https://www.linkedin.com/feed/update/urn:li:activity:7519564353310932992/}{\textbf{won the Final Shark Tank Elevator Pitch and People's Choice Award}}, judged by Antler and Monash Ventures.}
+        \resumeItem{Architected a \textbf{three-agent framework}: an orchestrator that plans sessions, a reasoning supervisor that marks answers and drives a shared whiteboard, and a voice model (AWS Nova Sonic 2) limited to conversation.}
+        \resumeItem{Created an offline evaluation harness scoring retrieval quality against a fixed regression set (local vector index with the same interface as Bedrock knowledge base), cutting each test cycle from \textbf{$\sim$10 min on AWS to under 1 min}.}
+        \resumeItem{Implemented asynchronous tool calling that cut average response latency by \textbf{52\% (2,500 ms to 1,200 ms)}, letting the voice model start speaking while content is still streaming from the supervisor.}
+        \resumeItem{Built the RAG layer over AWS Bedrock, grounding every tutor response in official VCE content, achieving a \textbf{top 5 retrieval hit rate of 91\%} by tuning chunk boundaries and the sliding context window.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -118,15 +110,15 @@
       \resumeProjectHeading
           {\textbf{\href{https://github.com/taxiivation-hfp/retention-router}{\underline{Retention Router}}} $|$ \emph{Python, TypeScript, Claude API, Supabase/Postgres, ElevenLabs, Twilio}}{}
           \resumeItemListStart
-            \resumeItem{Led a four-person team to the top 8 of the Forward: AI in Business Hackathon, building an outbound voice agent (ElevenLabs, Twilio) that calls gym members to renew memberships and win back inactive ones.}
-            \resumeItem{Built a document extraction pipeline with Claude structured outputs that parses PDF price lists into typed settings, checking each value against a verbatim source quote to block prompt injection.}
-            \resumeItem{Built a test suite of 81 deterministic checks and 31 simulated calls, replaced the voice agents' underlying model to eliminate reasoning leaks, and refined their prompts to raise the call pass rate from 74\% to 97\%.}
+            \resumeItem{Led a four-person team to the \textbf{top 8} of the Forward: AI in Business Hackathon, building an outbound voice agent (ElevenLabs, Twilio) that calls gym members to renew memberships and win back inactive ones.}
+            \resumeItem{Built a document extraction pipeline with Claude structured outputs that parses PDF price lists into typed settings, checking each value against a verbatim source quote to \textbf{block prompt injection}.}
+            \resumeItem{Built a test suite of \textbf{81 deterministic checks and 31 simulated calls}, replaced the voice agents' underlying model to eliminate reasoning leaks, and refined their prompts to raise the call pass rate from \textbf{74\% to 97\%}.}
           \resumeItemListEnd
       \resumeProjectHeading
           {\textbf{\href{https://github.com/taxiivation-hfp/personal-dashboard}{\underline{Personal Analytics Dashboard}}} $|$ \emph{Next.js, TypeScript, Claude API, libSQL/Turso, Vercel}}{}
           \resumeItemListStart
-            \resumeItem{Built a full-stack tracker (Next.js, libSQL) integrating Google Calendar through OAuth 2.0 and its REST API, with date-range caching that cut calendar requests from three to one per action.}
-            \resumeItem{Analyzed a month of daily-use data and found that tasks planned in the early morning ($\sim$6am) had the highest adherence; restructured my daily routine around the findings, raising average weekly adherence from 66\% to 87\%.}
+            \resumeItem{Built a full-stack tracker (Next.js, libSQL) integrating Google Calendar through OAuth 2.0 and its REST API, with date-range caching that cut calendar requests from \textbf{three to one per action}.}
+            \resumeItem{Analyzed a month of daily-use data and found that tasks planned in the early morning ($\sim$6am) had the highest adherence; restructured my daily routine around the findings, raising average weekly adherence from \textbf{66\% to 87\%}.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -134,16 +126,14 @@
 \section{Extracurricular}
   \resumeSubHeadingListStart
 
-    \resumeSubheading
-      {WIRED, Faculty of Information Technology Society, Monash University}{Aug 2026 -- Present}
-      {Vice President}{Oct 2026 -- Present}
+    \resumeProjectHeading{\textbf{Vice President} $|$ WIRED, Faculty of Information Technology Society, Monash University}{}
       \resumeItemListStart
         \resumeItem{Wear many hats: lead external communications, operations, people and culture, and media, build internal tools, and drive AI enablement.}
       \resumeItemListEnd
     \resumeProjectHeading{\textbf{Competitive eSports (Brawlhalla)} $|$ \emph{IGN: \textbf{taxiivation}}}{2022 -- Present}
       \resumeItemListStart
-        \resumeItem{Winter 2v2 2024, Winter 2v2 2025, and Winter 1v1 2025 Champion for Asia.}
-        \resumeItem{USD \$6,000+ in tournament earnings, signed to prolly2 eSports and formerly signed to Kingdom eSports.}
+        \resumeItem{Winter 2v2 2024, Winter 2v2 2025, and Winter 1v1 2025 \textbf{Champion for Asia}.}
+        \resumeItem{\textbf{USD \$6,000+} in tournament earnings, signed to prolly2 eSports and formerly signed to Kingdom eSports.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -151,10 +141,10 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \hspace{0.15in}\textbf{Languages and ML}{: Python, SQL, Bash, C++, R, PyTorch, pandas, NumPy} \\
-     \hspace{0.15in}\textbf{AI and Agents}{: LLM evaluation, tool calling, multi-agent orchestration, retrieval-augmented generation (RAG)} \\
-     \hspace{0.15in}\textbf{Cloud and DevOps}{: AWS (Bedrock, S3, Fargate, Cognito), Docker, GitHub Actions} \\
-     \hspace{0.15in}\textbf{Data}{: PostgreSQL, SQLite/libSQL, Supabase, MongoDB, Oracle SQL, Tableau}
+     \textbf{Languages and ML}{: Python, SQL, Bash, C++, R, PyTorch, pandas, NumPy} \\
+     \textbf{AI and Agents}{: LLM evaluation, tool calling, multi-agent orchestration, retrieval-augmented generation (RAG)} \\
+     \textbf{Cloud and DevOps}{: AWS (Bedrock, S3, Fargate, Cognito), Docker, GitHub Actions} \\
+     \textbf{Data}{: PostgreSQL, SQLite/libSQL, Supabase, MongoDB, Oracle SQL, Tableau}
     }}
  \end{itemize}
 
